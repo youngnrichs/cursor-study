@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "이미지 생성용",
+    "prompt": "What is DESIGN.md? DESIGN.md is a new concept introduced by Google Stitch. A plain-text design system document that AI agents read to generate consistent UI."
+  },
+  {
+    "id": 2,
+    "name": "사진 주변 말끔",
+    "prompt": "DESIGN.md is a single plain-text markdown file that describes a brand's visual language in a format AI agents can actually act on."
+  }
+]
